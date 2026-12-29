@@ -42,7 +42,7 @@
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
     "dotenv": "^18",
-    "prisma": "^7",
+    "prisma": "^8",
     "tsx": "^4",
     "tailwindcss": "^4"
   }
